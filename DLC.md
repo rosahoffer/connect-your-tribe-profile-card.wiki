@@ -10,7 +10,9 @@ In de analysefase heb ik geïnventariseerd wat er moest gebeuren om deze taak ui
 
 Ik ben begonnen met het schetsen van mijn visitekaartje op papier. Hier heb ik de visuele hiërarchie bepaald en welke gegevens ik uit de API wil laten tonen. Zie hieronder de schetsen voor desktop-versie en mobile-versie: 
 
-Afeeldingen------
+![IMG_9687](https://user-images.githubusercontent.com/112861375/218080799-926806d7-3ec6-4c25-baf6-2fb1f7716882.png)
+![IMG_9686](https://user-images.githubusercontent.com/112861375/218080822-2f163b1e-a60c-459a-b008-65366e80ed3a.png)
+![IMG_9688](https://user-images.githubusercontent.com/112861375/218080828-8d1bd723-cfeb-4222-9ef1-f0758c20cab7.png)
 
 Vervolgens heb ik in Figma mijn schetsen uitgewerkt, om een digitaal overzicht te krijgen welke stappen ik moet maken voor de bouwfase. Zie hier de link naar mijn Figma schets: 
 
