@@ -28,7 +28,16 @@ https://www.figma.com/proto/LdzsBlxE4pnimCQar9kEY1/Untitled?node-id=1%3A5&scalin
 
 ***
 
-In de bouwfase heb ik mijn beslissingen gerealiseerd in Node, HTML en CSS. Met mijn nieuwe HTML heb ik de .ejs bestanden aangepast in views. Ook heb ik de verwijzing van CSS gecheckt door de server te starten met “npm start” om te kijken of de wijzigingen goed doorgevoerd waren. Ook heb ik door middel van uitleg uit de colleges de “Fetch API” aangeroepen naar mijn index.js. 
+In de bouwfase heb ik mijn beslissingen gerealiseerd in Node, HTML en CSS. Met mijn nieuwe HTML heb ik de .ejs bestanden aangepast in views. Ook heb ik de verwijzing van CSS gecheckt door de server te starten met “npm start” om te kijken of de wijzigingen goed doorgevoerd waren. Ook heb ik door middel van uitleg uit de colleges de “Fetch API” aangeroepen naar mijn index.js. Zie hieronder de code die ik hiervoor heb gebruikt:
+
+```js
+
+const url = ('https://whois.fdnd.nl/api/v1/member/rosa-hoffer')
+const data = await fetch (url).then ((response)=> response.json())
+
+fetch(url).then((response) => response.json()).then((data) => console.log(data));
+
+```
 
 
 ### Integreren
